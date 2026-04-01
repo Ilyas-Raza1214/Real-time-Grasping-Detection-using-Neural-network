@@ -24,16 +24,7 @@ Add your demo video link here:
 
 You can also add screenshots or GIFs below.
 
-## Preview
 
-<p align="center">
-  <img src="/assets/gazebo_scene.png" alt="Gazebo Environment" width="30%">
-  <img src="/assets/detection_view.png" alt="YOLO Detection" width="30%">
-  <img src="/assets/grasp_execution.png" alt="Robot Grasp Execution" width="30%">
-</p>
-
-> Replace these images with your own screenshots.  
-> Create an `assets/` folder in the repo root and place your images there.
 
 ## Key Features
 
