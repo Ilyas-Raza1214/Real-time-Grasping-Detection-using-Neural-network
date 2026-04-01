@@ -1,7 +1,3 @@
-#  Objects Arrangement Robot
-
-__Objects Arrangement Robot Demo Video - [[YouTube]](https://youtu.be/xkUNAQp0_Gk)__
-## Environment
 # Real-Time Grasp Detection and Robotic Sorting using ROS, YOLO, and MoveIt
 
 A robotics and computer vision project for **real-time object detection, grasp planning, and sorting** in simulation using **ROS**, **Gazebo**, **MoveIt**, and a **YOLO-based detection pipeline**.
@@ -24,7 +20,7 @@ This project is useful for demonstrating how computer vision can be integrated w
 
 Add your demo video link here:
 
-- **YouTube Demo:** [[YouTube]](https://youtu.be/xkUNAQp0_Gk)__
+- **YouTube Demo:** [[YouTube]](https://youtu.be/xkUNAQp0_Gk)
 
 You can also add screenshots or GIFs below.
 
