@@ -305,8 +305,7 @@ Original reference currently mentioned in the repository:
 Machine Learning Engineer | Computer Vision | Robotics | Applied AI
 
 - GitHub: https://github.com/Ilyas-Raza1214
-- LinkedIn: `ADD_YOUR_LINKEDIN_LINK`
-- Email: `ADD_YOUR_EMAIL_IF_YOU_WANT`
+- Email: `engrilyasraza51214@gmail.com`
 
 ## License
 
